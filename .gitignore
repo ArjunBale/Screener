@@ -1,0 +1,6 @@
+__pycache__/
+venv/
+run_daily.bat
+data/prices.parquet
+data/last_full.txt
+data/log.txt
