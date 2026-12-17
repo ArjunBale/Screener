@@ -16,5 +16,14 @@
   "pending": null,
   "holding": null,
   "trades": []
+ },
+ "ITC": {
+  "strategy": "RSI2 20/55 + SMA200",
+  "added": "2026-12-17",
+  "last_date": "2026-12-17",
+  "price": 304.4,
+  "pending": null,
+  "holding": null,
+  "trades": []
  }
 }
