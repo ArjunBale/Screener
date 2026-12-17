@@ -7,5 +7,14 @@
   "pending": null,
   "holding": null,
   "trades": []
+ },
+ "HDFCBANK": {
+  "strategy": "EMA 50/100",
+  "added": "2026-12-17",
+  "last_date": "2026-12-17",
+  "price": 877.5,
+  "pending": null,
+  "holding": null,
+  "trades": []
  }
 }
