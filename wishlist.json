@@ -2,8 +2,8 @@
  "IDFCFIRSTB": {
   "strategy": "BB breakout 20, 1.5",
   "added": "2026-12-17",
-  "last_date": "2026-12-30",
-  "price": 80.77,
+  "last_date": "2026-12-31",
+  "price": 80.8,
   "pending": null,
   "holding": null,
   "trades": []
@@ -11,8 +11,8 @@
  "HDFCBANK": {
   "strategy": "EMA 50/100",
   "added": "2026-12-17",
-  "last_date": "2026-12-30",
-  "price": 831.8,
+  "last_date": "2026-12-31",
+  "price": 847.9,
   "pending": null,
   "holding": null,
   "trades": []
@@ -20,8 +20,8 @@
  "ITC": {
   "strategy": "RSI2 20/55 + SMA200",
   "added": "2026-12-17",
-  "last_date": "2026-12-30",
-  "price": 293.1,
+  "last_date": "2026-12-31",
+  "price": 296.3,
   "pending": null,
   "holding": {
    "date": "2026-12-28",
